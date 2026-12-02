@@ -35,13 +35,13 @@
     "@types/node": "^26.6.11",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-prettier": "^5.5.7",
     "globals": "^17.14.0",
     "husky": "^9.1.7",
     "jest": "^30.5.2",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.6.3",
     "pino-pretty": "^13.2.0",
     "prettier": "^3.10.1",
     "ts-jest": "^29.4.15",
@@ -74,5 +74,5 @@
       "prettier --write"
     ]
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.25.1"
 }
