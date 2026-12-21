@@ -33,7 +33,7 @@
     "@types/better-sqlite3": "^9.6.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
-    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
     "@typescript-eslint/parser": "^8.75.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
@@ -50,7 +50,7 @@
     "tsup": "^9.0.0",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   },
   "dependencies": {
     "@googleapis/sheets": "^18.3.0",
@@ -62,7 +62,7 @@
     "better-sqlite3": "^13.2.0",
     "bree": "^9.2.9",
     "chrono-node": "^2.10.3",
-    "google-auth-library": "11.4.0",
+    "google-auth-library": "11.4.1",
     "grammy": "^1.48.0",
     "http-terminator": "^3.2.0",
     "open": "^11.0.4",
